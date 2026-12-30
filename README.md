@@ -1,7 +1,5 @@
 # Agile-Team-Project
 Mini Project for agile practical
-# Agile-Team-Project
-Mini Project for agile practical
 # Student Activity Management System
 ## Project Description
 This project is developed as part of an Agile practical assignment.
@@ -11,7 +9,7 @@ event registration and participation records.
 -Pratiksha Bhosale-Team Coordinator
 -Aditya Chaudhari-Frontend Developer
 -Shweta Dalimbkar-Backend Developer
--Sakshi Dandvate-Dabase Designer
+-Sakshi Dandvate-Database Designer
 -Aditya Dandvate-Testing and Documentation
 ## Tools and Technologies
 -GitHub
