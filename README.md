@@ -9,8 +9,8 @@ event registration and participation records.
 -Pratiksha Bhosale-Team Coordinator
 -Aditya Chaudhari-Frontend Developer
 -Shweta Dalimbkar-Backend Developer
--Sakshi Dandvate-Database Designer
--Aditya Dandvate-Testing and Documentation
+-Sakshi Dandavate-Database Designer
+-Aditya Dandavate-Testing and Documentation
 ## Tools and Technologies
 -GitHub
 -Agile Board
